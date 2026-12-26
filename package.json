@@ -2,7 +2,7 @@
   "name": "collectpro",
   "version": "3.6.6",
   "description": "تطبيق تحصيل شامل واحترافى",
-  "repository": "https://github.com/emontal30/CollectPro.git",
+  "repository": "https://github.com/emontal303-rgb/CollectPro.git",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

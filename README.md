@@ -1,7 +1,7 @@
 # CollectPro - نظام إدارة التحصيلات الاحترافي
 
 <p align="center">
-  <img src="public/favicon.svg" alt="CollectPro Logo" width="150"/>
+  <img src="public/logo-momkn.png" alt="CollectPro Logo" width="150"/>
 </p>
 
 <p align="center">
@@ -568,7 +568,7 @@ erDiagram
 #### 1. استنساخ المستودع
 
 ```bash
-git clone https://github.com/emontal30/CollectPro.git
+git clone https://github.com/emontal303-rgb/CollectPro.git
 cd CollectPro
 ```
 
@@ -1112,7 +1112,7 @@ chore: تحديثات صيانة
 
 ### الإبلاغ عن المشاكل
 
-افتح [Issue جديد](https://github.com/emontal30/CollectPro/issues) مع:
+افتح [Issue جديد](https://github.com/emontal303-rgb/CollectPro/issues) مع:
 
 - وصف واضح للمشكلة
 - خطوات إعادة إنتاج المشكلة
@@ -1125,8 +1125,8 @@ chore: تحديثات صيانة
 
 ### الحصول على المساعدة
 
-- 📧 **البريد الإلكتروني**: افتح [Issue](https://github.com/emontal30/CollectPro/issues)
-- 💬 **GitHub Discussions**: [ناقش الأفكار](https://github.com/emontal30/CollectPro/discussions)
+- 📧 **البريد الإلكتروني**: افتح [Issue](https://github.com/emontal303-rgb/CollectPro/issues)
+- 💬 **GitHub Discussions**: [ناقش الأفكار](https://github.com/emontal303-rgb/CollectPro/discussions)
 - 📚 **الوثائق**: راجع هذا الملف والتعليقات في الكود
 
 ### روابط مفيدة
@@ -1181,15 +1181,15 @@ copies of the Software...
 
 ## 📊 إحصائيات المشروع
 
-![GitHub stars](https://img.shields.io/github/stars/emontal30/CollectPro?style=social)
-![GitHub forks](https://img.shields.io/github/forks/emontal30/CollectPro?style=social)
-![GitHub issues](https://img.shields.io/github/issues/emontal30/CollectPro)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/emontal30/CollectPro)
+![GitHub stars](https://img.shields.io/github/stars/emontal303-rgb/CollectPro?style=social)
+![GitHub forks](https://img.shields.io/github/forks/emontal303-rgb/CollectPro?style=social)
+![GitHub issues](https://img.shields.io/github/issues/emontal303-rgb/CollectPro)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/emontal303-rgb/CollectPro)
 
 ---
 
 <p align="center">
-  صنع فـ ❤️ ي الاهلى ممكن
+  صنع بـ ❤️ في مصر
 </p>
 
 <p align="center">
